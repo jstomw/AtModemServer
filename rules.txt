@@ -1,0 +1,8 @@
+AT=OK
+ATE[1,0]=OK
+ATI=Model: Custom Linux Modem\r\nOK
+AT+CSQ=25,99\r\nOK
+AT+CPIN=READY\r\nOK
+AT+CGMR=V1.0.0_B2026\r\nOK
+AT+CMGS="+7*"=\r\n> 
+AT+CFUN=.=OK
